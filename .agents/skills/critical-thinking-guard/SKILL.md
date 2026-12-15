@@ -12,8 +12,8 @@ description: >-
   blind-spot checks, or red-teaming. Do NOT trigger for low-risk routine tasks
   such as quick lookups, simple formatting, translations, or minor edits; for
   external industry/energy research, literature reviews, patent prior-art
-  checks, or report citation audits, defer to `my-article-playbook`.
-version: "1.0.1"
+  checks, or report citation audits, defer to `golden-research-rules`.
+version: "1.0.2"
 ---
 
 # Critical Thinking Guard (`critical-thinking-guard`)
@@ -101,9 +101,9 @@ For **High-Risk** proposals, strategic decisions, or formal reviews — before f
 
 ---
 
-## Coordination with `my-article-playbook`
+## Coordination with `golden-research-rules`
 
-- When a task is primarily **external research, industry/energy macro or micro study, literature review, patent prior-art comparison, or report citation auditing**, defer the workflow to `my-article-playbook` (do not run a second Gate 1 interview or duplicate delivery audit table).
+- When a task is primarily **external research, industry/energy macro or micro study, literature review, patent prior-art comparison, or report citation auditing**, defer the workflow to `golden-research-rules` (do not run a second Gate 1 interview or duplicate delivery audit table).
 - For high-stakes L3 research feeding a major internal decision, `critical-thinking-guard` contributes only its **Gate 3 (2–3 Reverse-Quiz Defense Questions)** at the very end.
 
 ---
