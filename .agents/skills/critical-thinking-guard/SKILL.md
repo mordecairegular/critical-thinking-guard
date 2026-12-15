@@ -10,8 +10,10 @@ description: >-
   evaluating, or critiquing medium-to-high-stakes work proposals, decisions,
   project plans, analytical memos, or when the user asks for critical thinking,
   blind-spot checks, or red-teaming. Do NOT trigger for low-risk routine tasks
-  such as quick lookups, simple formatting, translations, or minor edits.
-version: "1.0.0"
+  such as quick lookups, simple formatting, translations, or minor edits; for
+  external industry/energy research, literature reviews, patent prior-art
+  checks, or report citation audits, defer to `my-article-playbook`.
+version: "1.0.1"
 ---
 
 # Critical Thinking Guard (`critical-thinking-guard`)
@@ -96,6 +98,13 @@ For **High-Risk** proposals, strategic decisions, or formal reviews — before f
 
 - **起草新方案 / 业务决策 (Drafting & Decision-Making)**: Run Gate 1 (brief alignment + hypothesis/blind-spot pass) → deliver structured options with explicit trade-offs → Gate 2 Audit → Gate 3 Steelman + Reverse-Quiz.
 - **评审已有提案 / 挑刺 (Document Review & Red-Teaming)**: Ask the user's initial impression first (Gate 1) → inspect primary claims, silent assumptions, missing alternatives, and failure modes → distinguish *verified defects* from *open questions* (Gate 2) → list the top 3 questions the proposal author must answer before approval (Gate 3).
+
+---
+
+## Coordination with `my-article-playbook`
+
+- When a task is primarily **external research, industry/energy macro or micro study, literature review, patent prior-art comparison, or report citation auditing**, defer the workflow to `my-article-playbook` (do not run a second Gate 1 interview or duplicate delivery audit table).
+- For high-stakes L3 research feeding a major internal decision, `critical-thinking-guard` contributes only its **Gate 3 (2–3 Reverse-Quiz Defense Questions)** at the very end.
 
 ---
 
